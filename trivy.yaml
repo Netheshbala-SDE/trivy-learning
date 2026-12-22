@@ -1,0 +1,5 @@
+# Shared settings. Action inputs and TRIVY_* variables override this file.
+timeout: 10m
+scan:
+  skip-dirs:
+    - .venv
