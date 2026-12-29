@@ -7,7 +7,8 @@ def index():
     print("Hi")
     return jsonify(message="Hello from the Trivy demo")
 
-GITHUB_TOKEN="#########65555611888888898222222222"
+# Fake token for the demo only. Never commit a real one.
+GITHUB_TOKEN = "ghp_abcdefghijklmnopqrstuvwxyz0123456789"
 @app.get("/health")
 def health():
     return jsonify(status="ok")
